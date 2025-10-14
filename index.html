@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Booking Lapangan</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<style>
+  body {
+  font-family: Arial, sans-serif; 
+  margin: 20px;                   
+  background: #f8f9fa;    
+
+}
+  label {
+    display: block;
+    /* width: 150px; */
+    margin-bottom: 10px;
+    margin-top: 10px;
+  }
+  form {
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 250px;
+  }
+  input, select {
+    padding: 10px;
+    margin-bottom: 10px;
+    width: 97%;
+    border-radius: 7px;
+    border-color: #d1d1d1;
+
+  }
+  radio {
+    margin-left: 10px;
+    margin-right: 5px;
+    width: 20px;
+    height: 20px;
+    vertical-align: middle;
+  }
+  combo-box {
+    width: 200px;
+    /* border-radius: 10px; */
+  }
+  button {
+    padding: 15px 385px;
+    border-radius: 10px;
+    font-size: large;
+    font-weight: bold;
+    background-color: #4f3cff;
+    color: white;
+    border: none;
+    cursor: pointer;
+  }
+  button:hover {
+    background-color: #ff00d4;
+  }
+  .radio-group {
+    display: flex;
+    gap: 20px;
+    margin-top: 5px;
+  }
+
+</style>
+
+<body>
+  
+  <form style="max-width: 900px;" id="formBooking">
+    <h1 style="text-align: center; font-weight: bold;">Quiz Booking Lapangan 084</h1>
+
+    <label style="font-weight: bold;" for="nama">Nama</label>
+    <input type="text" id="nama" name="nama" placeholder="Masukkan nama"><br><br>
+
+     <label style="font-weight: bold;">Status</label>
+    <div class="radio-group">
+      <input class="form-check-input" type="radio" name="diskon" value="Non-Member"> Non Member
+      <input class="form-check-input" type="radio" name="diskon" value="Member"> Member
+    </div>
+
+    <label style="font-weight: bold;" for="tempat">Pilih Lapangan</label>
+    <select id="tempat" name="tempat" >
+    <option value="">-- Pilih Lapangan --</option>
+      <option value="A">A</option>
+      <option value="B">B</option>
+      <option value="C">C</option>
+    </select>
+    <br><br>
+
+    <label style="font-weight: bold;" for="waktu">Tanggal Booking</label>
+    <input type="date" id="waktu" name="waktu">
+    <br><br>
+    
+    <label style="font-weight: bold;" for="harga">Harga Per Jam (Rp)</label>
+    <input type="number" id="harga" name="harga" min="0" placeholder="Contoh: 5000" required>
+    <br><br>
+
+    <label style="font-weight: bold;" for="jumlah">Jumlah Jam</label>
+    <input type="number" id="jumlah" name="jumlah" min="1" placeholder="Contoh: 2" required>
+    <br><br>
+    
+
+    <button type="submit">Simpan</button>
+    
+      <script src="script.js"></script>
+
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </form>
+</body>
+</html>
